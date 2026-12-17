@@ -1,0 +1,192 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f0edff, #e8f3ff);
+    color: #29243f;
+    min-height: 100vh;
+    padding: 35px 18px;
+}
+
+.page {
+    max-width: 720px;
+    margin: auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 34px;
+    font-weight: bold;
+    color: #6854d9;
+    letter-spacing: -1px;
+}
+
+.header p {
+    color: #77718e;
+    margin-top: 8px;
+}
+
+.story-card {
+    background: white;
+    padding: 38px;
+    border-radius: 20px;
+    box-shadow: 0 12px 40px rgba(70, 55, 130, 0.10);
+}
+
+h1 {
+    margin: 0;
+    color: #302957;
+    font-size: 27px;
+}
+
+.subtitle {
+    color: #858095;
+    margin: 10px 0 28px;
+    line-height: 1.6;
+}
+
+label {
+    display: block;
+    margin: 20px 0 9px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #49425f;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e1deeb;
+    border-radius: 10px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fcfbff;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #806be8;
+    box-shadow: 0 0 0 3px #806be820;
+}
+
+textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #7862e5, #5944c5);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.92;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#message {
+    margin-top: 18px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#audio-section {
+    margin-top: 28px;
+    padding: 22px;
+    background: #f5f2ff;
+    border-radius: 12px;
+}
+
+#audio-section h2 {
+    font-size: 20px;
+    color: #5140bd;
+}
+
+audio {
+    width: 100%;
+    margin: 12px 0;
+}
+
+#download-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #5944c5;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #8a849d;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    .story-card {
+        padding: 24px 18px;
+    }
+
+    .logo {
+        font-size: 29px;
+    }
+}
+
+.audio-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.audio-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8e2ff;
+    color: #5944c5;
+    border-radius: 12px;
+    font-size: 28px;
+}
+
+.audio-heading h2 {
+    margin: 0 0 5px;
+}
+
+.audio-heading p {
+    margin: 0;
+    color: #858095;
+    font-size: 14px;
+}
+
+#download-link {
+    text-decoration: none;
+    padding: 10px 16px;
+    background: #e8e2ff;
+    border-radius: 8px;
+}
+
+#download-link:hover {
+    background: #ddd5ff;
+}

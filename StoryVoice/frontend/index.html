@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StoryVoice | Create Your Story</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="page">
+        <header class="header">
+            <div class="logo">StoryVoice</div>
+            <p>Every story deserves to be heard.</p>
+        </header>
+
+        <section class="story-card">
+            <h1>Create Your Story</h1>
+            <p class="subtitle">
+                Write your story, choose a language, and turn it into audio.
+            </p>
+
+            <form id="story-form">
+                <label for="title">Story Title</label>
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Give your story a beautiful title"
+                    required
+                >
+
+                <label for="language">Choose Audio Language</label>
+                <select id="language" required>
+                    <option value="">Select a language</option>
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                    <option value="es">Spanish</option>
+                    <option value="fr">French</option>
+                    <option value="de">German</option>
+                </select>
+
+                <label for="story">Your Story</label>
+                <textarea
+                    id="story"
+                    rows="10"
+                    placeholder="Once upon a time..."
+                    required
+                ></textarea>
+
+                <button type="submit" id="generate-btn">
+                    Generate Audio
+                </button>
+            </form>
+
+            <div id="message"></div>
+
+           <section id="audio-section" hidden>
+    <div class="audio-heading">
+        <span class="audio-icon">♫</span>
+        <div>
+            <h2>Your Audio Is Ready!</h2>
+            <p>Your story has been turned into audio.</p>
+        </div>
+    </div>
+
+    <audio id="audio-player" controls></audio>
+
+    <a id="download-link" download="storyvoice.mp3">
+        ↓ Download MP3
+    </a>
+</section>
+        </section>
+
+        <footer>
+            Made with StoryVoice
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
